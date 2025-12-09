@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "types.h": "c",
+        "buffer.h": "c",
+        "stat.h": "c",
+        "doudizhu.h": "c",
+        "fcntl.h": "c",
+        "string.h": "c",
+        "time.h": "c",
+        "timer.h": "c",
+        "stdbool.h": "c",
+        "type_traits": "c",
+        "touch.h": "c",
+        "stdio.h": "c"
+    }
+}
